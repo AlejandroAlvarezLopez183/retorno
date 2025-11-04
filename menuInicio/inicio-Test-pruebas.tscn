@@ -1,0 +1,33 @@
+[gd_scene load_steps=2 format=3 uid="uid://cqrd3m8jtb8qt"]
+
+[ext_resource type="Script" uid="uid://cqua1urvqpi6g" path="res://menuInicio/inicio_test_pruebas.gd" id="1_j4tdp"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j4tdp")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 517.0
+offset_top = 62.0
+offset_right = 692.0
+offset_bottom = 85.0
+text = "retorno del heroe"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 499.0
+offset_top = 148.0
+offset_right = 673.0
+offset_bottom = 188.0
+
+[node name="simulacionBatalla" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Simulacion de Batalla"
+
+[connection signal="pressed" from="VBoxContainer/simulacionBatalla" to="." method="_on_simulacion_batalla_pressed"]
