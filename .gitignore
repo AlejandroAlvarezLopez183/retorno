@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.translation
+export_presets.cfg
+
+# Mono-specific ignores
+.mono/
+bin/
+obj/
+
+# General ignores
+.DS_Store
+*.swp
+*.swo
